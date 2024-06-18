@@ -1,4 +1,4 @@
-# Creal-Actions
+# Actions
 ## name
 The name of your runner. Used in printing success, failure, and [verbose](https://github.com/oonamo/creal/wiki/Flags#verbose) statements.
 Defaults to the number of runner.
